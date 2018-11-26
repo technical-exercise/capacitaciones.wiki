@@ -1,14 +1,6 @@
-### Enigmail
-
-1.  Instalar Enigmail
-
-2.  Generar llaves públicas y privadas
-
-3.  Intercambiar llaves públicas
-
 ### Notes
 
-  - Llaves públicas son archivos de texto que se intercambias entre
+  - Llaves públicas son archivos de texto que se intercambian entre
     personas que quieren comunicarse entre sí con correo cifrado.
 
   - Llaves públicas es intercambio *avant la lettre*. Alma le da su
@@ -18,19 +10,25 @@
   - Las llaves tienen su propia contraseña. Esta contraseña no tiene
     nada que ver con otras contraseñas que estén usando en su compu.
 
-### Narratives
+  - Cuando están escribiendo un correo, Thunderbird les avisa si el
+    correo es cifrado.
 
-1.  E ha configurado su correo cifrado hace varios meses. E quiere saber
-    cual es su llave publica.
+### Enigmail
 
-2.  A solamente puede intercambiar correo cifrado con B. A quiere
-    intercambiar correo cifrado con el resto del equipo.
+1.  Instalar Enigmail
 
-3.  C se incorpora al equipo. Quiere intercambiar correo cifrado con
-    todo el equipo.
+2.  Generar llaves públicas y privadas
 
-4.  D pregunta *Me podría explicar que es lo que se tiene que hacer o
-    como funciona \[la llave
-publica\]?*
+3.  Intercambiar llaves
+públicas
 
 ### He configurado el correo cifrado hace varios meses. ¿Cuál es la llave pública?
+
+Hay más de una manera de hacerlo\!
+
+1.  *Hamburger \> Enigmail \> Key Management \> Select myself \> Botón
+    derecho \> Export Keys to File \> Export Public Keys Only \> Save*
+
+    ![](cual_es_llave_publica_01.gif)
+
+2.  *Write \> Enigmail \> Attach My Public Key*
