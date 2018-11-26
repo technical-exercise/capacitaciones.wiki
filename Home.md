@@ -7,7 +7,7 @@
     llave pública a Berenice. Reciprocamente, Berenice le da su llave
     pública a Alma.
     
-    ![](agreement_aajr.svg)
+    ![](undraw_agreement_aajr.png)
 
   - Las llaves tienen su propia contraseña. Esta contraseña no tiene
     nada que ver con otras contraseñas que estén usando en su compu.
