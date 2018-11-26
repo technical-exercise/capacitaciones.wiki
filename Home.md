@@ -4,10 +4,7 @@
 
 2.  Generar llaves públicas y privadas
 
-3.  Intercambiar llaves
-públicas
-
-### He configurado el correo cifrado hace varios meses. ¿Cuál es la llave pública?
+3.  Intercambiar llaves públicas
 
 ### Notes
 
@@ -33,4 +30,7 @@ públicas
     todo el equipo.
 
 4.  D pregunta *Me podría explicar que es lo que se tiene que hacer o
-    como funciona \[la llave publica\]?*
+    como funciona \[la llave
+publica\]?*
+
+### He configurado el correo cifrado hace varios meses. ¿Cuál es la llave pública?
