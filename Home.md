@@ -6,6 +6,8 @@
   - Llaves públicas es intercambio *avant la lettre*. Alma le da su
     llave pública a Berenice. Reciprocamente, Berenice le da su llave
     pública a Alma.
+    
+    ![](agreement_aajr.svg)
 
   - Las llaves tienen su propia contraseña. Esta contraseña no tiene
     nada que ver con otras contraseñas que estén usando en su compu.
@@ -28,7 +30,7 @@ Hay más de una manera de hacerlo\!
 
 1.  *Hamburger \> Enigmail \> Key Management \> Select myself \> Botón
     derecho \> Export Keys to File \> Export Public Keys Only \> Save*
-
+    
     ![](cual_es_llave_publica_01.gif)
 
 2.  *Write \> Enigmail \> Attach My Public Key*
