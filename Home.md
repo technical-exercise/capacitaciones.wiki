@@ -26,11 +26,14 @@ públicas
 
 ### He configurado el correo cifrado hace varios meses. ¿Cuál es la llave pública?
 
-Hay más de una manera de hacerlo\!
+Dos maneras de hacerlo:
 
 1.  *Hamburger \> Enigmail \> Key Management \> Select myself \> Botón
     derecho \> Export Keys to File \> Export Public Keys Only \> Save*
     
     ![](cual_es_llave_publica_01.gif)
 
-2.  *Write \> Enigmail \> Attach My Public Key*
+2.  Con este metodo se puede mandar la llave como archivo adjunto *Write
+    \> Enigmail \> Attach My Public Key*
+    
+    ![](cual_es_llave_publica_02.gif)
