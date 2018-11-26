@@ -1,10 +1,22 @@
+### Enigmail
+
+1.  Instalar Enigmail
+
+2.  Generar llaves públicas y privadas
+
+3.  Intercambiar llaves
+públicas
+
+### He configurado el correo cifrado hace varios meses. ¿Cuál es la llave pública?
+
 ### Notes
 
-  - Llaves públicas es un archivo de texto que se intercambia entre
-    personas que quieren comunicarse entre si con correo cifrado.
+  - Llaves públicas son archivos de texto que se intercambias entre
+    personas que quieren comunicarse entre sí con correo cifrado.
 
-  - Llaves públicas es intercambio *avant la lettre*. A le da su llave
-    pública a B. Reciprocamente, B le da su llave pública a A.
+  - Llaves públicas es intercambio *avant la lettre*. Alma le da su
+    llave pública a Berenice. Reciprocamente, Berenice le da su llave
+    pública a Alma.
 
   - Las llaves tienen su propia contraseña. Esta contraseña no tiene
     nada que ver con otras contraseñas que estén usando en su compu.
