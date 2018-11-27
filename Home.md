@@ -14,6 +14,8 @@
 
   - Cuando están escribiendo un correo, Thunderbird les avisa si el
     correo es cifrado.
+    
+    ![](thunderbird_encrypted_lock_icon.png)
 
 ### Enigmail
 
