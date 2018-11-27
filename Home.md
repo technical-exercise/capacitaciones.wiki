@@ -3,9 +3,9 @@
   - Llaves públicas son archivos de texto que se intercambian entre
     personas que quieren comunicarse entre sí con correo cifrado.
 
-  - Llaves públicas es intercambio *avant la lettre*. Alma le da su
-    llave pública a Berenice. Reciprocamente, Berenice le da su llave
-    pública a Alma.
+  - Llaves públicas es intercambio *avant la lettre*. Adriana le da su
+    llave pública a Betty. Reciprocamente, Betty le da su llave pública
+    a Adriana.
     
     ![](undraw_agreement_aajr.png)
 
@@ -24,17 +24,21 @@
 
 ### Hacemos correo cifrado con el plugin *Enigmail* de *Thunderbird*
 
-Hay muchos tutoriales en internet. Por ejemplo:
-<https://posteo.de/en/help/how-do-i-encrypt-emails-using-enigmail-in-thunderbird>
+Hay muchos tutoriales en internet. Por
+    ejemplo:
 
-A grandes rasgos son 3 procesos:
+  - <https://posteo.de/en/help/how-do-i-encrypt-emails-using-enigmail-in-thunderbird>
+
+  - <https://www.enigmail.net/index.php/en/user-manual/quick-start>
+
+Hay 3 procesos:
 
 1.  Instalar Enigmail
 
 2.  Generar llave pública y llave privada
 
 3.  Intercambiar llaves
-pública
+públicas
 
 ### He configurado el correo cifrado hace varios meses. ¿Cuál es la llave pública?
 
