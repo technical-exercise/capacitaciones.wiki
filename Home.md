@@ -17,14 +17,19 @@
     
     ![](thunderbird_encrypted_lock_icon.png)
 
-### Enigmail
+### Hacemos correo cifrado con el plugin *Enigmail* de *Thunderbird*
+
+Hay muchos tutoriales en internet. Por ejemplo:
+<https://posteo.de/en/help/how-do-i-encrypt-emails-using-enigmail-in-thunderbird>
+
+A grandes rasgos son 3 procesos:
 
 1.  Instalar Enigmail
 
-2.  Generar llaves públicas y privadas
+2.  Generar llave pública y llave privada
 
 3.  Intercambiar llaves
-públicas
+pública
 
 ### He configurado el correo cifrado hace varios meses. ¿Cuál es la llave pública?
 
