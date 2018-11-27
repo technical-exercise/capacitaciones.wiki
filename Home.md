@@ -17,6 +17,11 @@
     
     ![](thunderbird_encrypted_lock_icon.png)
 
+  - Cuando están leyendo un correo, Thunderbird les avisa si el correo
+    es cifrado.
+    
+    ![](thunderbird_read_encrypted_message_icons.png)
+
 ### Hacemos correo cifrado con el plugin *Enigmail* de *Thunderbird*
 
 Hay muchos tutoriales en internet. Por ejemplo:
