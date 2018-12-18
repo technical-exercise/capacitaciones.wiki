@@ -1,3 +1,3 @@
-  - [Correo cifrado](correo-cifrado)
+  - [Correo cifrado](Correo-cifrado)
 
-  - [Sitio WordPress](wordpress)
+  - [Sitio WordPress](WordPress)
