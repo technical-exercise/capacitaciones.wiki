@@ -64,3 +64,7 @@ En la imagen he señalado el slider con rojo.
 ### What you saw instead / Lo que realmente viste
 
 No veo el slider.
+
+### x
+
+https://trello.com/b/ivyj3xgu/wordpress
