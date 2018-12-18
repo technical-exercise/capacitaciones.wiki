@@ -57,7 +57,7 @@ En la parte superior de la página, abajo del logo *principal* y el menú
 *principal* espero ver un slider del plugin *Revolution Slider*.
 
 Este slider generalmente aparece entre el título *HOME* y el marquee del
-plugin *Algo Scroll*.
+plugin *Horizontal scrolling announcement*.
 
 En la imagen he señalado el slider con rojo.
 
