@@ -1,3 +1,3 @@
-  - [Correo cifrado](correo-cifrado.md)
+  - [Correo cifrado](correo-cifrado)
 
-  - [Sitio WordPress](wordpress.md)
+  - [Sitio WordPress](wordpress)
