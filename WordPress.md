@@ -1,4 +1,6 @@
-### Painless bug tracking
+### Painless bug tracking (2000)
+
+<https://www.joelonsoftware.com/2000/11/08/painless-bug-tracking/>
 
 > One of the biggest incorrect facts that programmers consistently seem
 > to believe is that they can remember all their bugs or keep them on
@@ -53,6 +55,10 @@ En la parte superior de la página, abajo del logo *principal* y el menú
 Este slider generalmente aparece entre el título *HOME* y el marquee del
 plugin *Algo Scroll*.
 
+Quiero que la página principal se vea como en la imagen:
+
+![](what-you-expected-to-see.png)
+
 ### What you saw instead / Lo que realmente viste
 
-No veo el slider
+No veo el slider.
