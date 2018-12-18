@@ -49,15 +49,17 @@ Ir a <https://sontusdatos.org>
 
 ### What you expected to see / Lo que esperabas ver
 
+Quiero que la página principal se vea como en la imagen:
+
+![](what-you-expected-to-see.png)
+
 En la parte superior de la página, abajo del logo *principal* y el menú
 *principal* espero ver un slider del plugin *Revolution Slider*.
 
 Este slider generalmente aparece entre el título *HOME* y el marquee del
 plugin *Algo Scroll*.
 
-Quiero que la página principal se vea como en la imagen:
-
-![](what-you-expected-to-see.png)
+En la imagen he señalado el slider con rojo.
 
 ### What you saw instead / Lo que realmente viste
 
