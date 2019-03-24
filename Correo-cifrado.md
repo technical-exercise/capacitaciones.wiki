@@ -46,8 +46,6 @@ Dos maneras de hacerlo:
 
 1.  *Hamburger \> Enigmail \> Key Management \> Select myself \> Botón
     derecho \> Export Keys to File \> Export Public Keys Only \> Save*
-    
-    ![](cual_es_llave_publica_01.gif)
 
 2.  Con este metodo se puede mandar la llave como archivo adjunto *Write
     \> Enigmail \> Attach My Public Key*
